@@ -1,0 +1,30 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "mc-hp-2bad-deploy"
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "mc-hp-2bad"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "mc-hp-2bad"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "name": "c",
+            "image": "registry.invalid/never-pulls:1"
+          }
+        ]
+      }
+    }
+  }
+}

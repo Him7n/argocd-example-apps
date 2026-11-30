@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "mb-b3-cm"
+  },
+  "data": {
+    "v": "1"
+  }
+}

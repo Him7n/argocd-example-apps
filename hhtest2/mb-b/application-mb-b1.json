@@ -1,0 +1,31 @@
+{
+  "apiVersion": "argoproj.io/v1alpha1",
+  "kind": "Application",
+  "metadata": {
+    "name": "mb-b1",
+    "namespace": "argocd",
+    "labels": {
+      "harness.io/envRef": "environment",
+      "harness.io/serviceRef": "service",
+      "team": "red",
+      "tier": "gold"
+    }
+  },
+  "spec": {
+    "project": "ac87e41e",
+    "source": {
+      "repoURL": "https://github.com/Him7n/argocd-example-apps.git",
+      "path": "hhtest2/mb-b1",
+      "targetRevision": "master"
+    },
+    "destination": {
+      "server": "https://kubernetes.default.svc",
+      "namespace": "hhtest"
+    },
+    "syncPolicy": {
+      "syncOptions": [
+        "CreateNamespace=true"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "mb-n4-extra"
+  },
+  "data": {
+    "v": "1"
+  }
+}

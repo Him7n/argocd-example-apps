@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "ma-d3-cm"
+  },
+  "data": {
+    "v": "1"
+  }
+}

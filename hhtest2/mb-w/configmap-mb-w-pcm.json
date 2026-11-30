@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "mb-w-pcm"
+  },
+  "data": {
+    "v": "1"
+  }
+}

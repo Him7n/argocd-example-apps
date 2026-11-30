@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "mc-hk-3ok-cm"
+  },
+  "data": {
+    "v": "1"
+  }
+}

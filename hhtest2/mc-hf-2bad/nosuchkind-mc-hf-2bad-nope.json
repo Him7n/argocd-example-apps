@@ -1,0 +1,8 @@
+{
+  "apiVersion": "example.invalid/v1",
+  "kind": "NoSuchKind",
+  "metadata": {
+    "name": "mc-hf-2bad-nope"
+  },
+  "spec": {}
+}
