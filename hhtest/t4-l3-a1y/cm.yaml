@@ -1,0 +1,11 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "t4-l3-a1y-cm"
+  },
+  "data": {
+    "v": "1"
+  }
+}
+---
