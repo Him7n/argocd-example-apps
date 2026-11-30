@@ -1,0 +1,8 @@
+{
+  "apiVersion": "nope.example.com/v1",
+  "kind": "Nope",
+  "metadata": {
+    "name": "t8-bad-nope"
+  },
+  "spec": {}
+}

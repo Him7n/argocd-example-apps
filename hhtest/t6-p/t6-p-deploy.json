@@ -1,0 +1,30 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "t6-p-deploy"
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "t6-p"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "t6-p"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "name": "c",
+            "image": "registry.invalid/never/pulls:0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "t6-p-cm"
+  },
+  "data": {
+    "v": "1"
+  }
+}
