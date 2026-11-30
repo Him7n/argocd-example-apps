@@ -1,0 +1,11 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "tx-root-pcm",
+    "namespace": "argocd"
+  },
+  "data": {
+    "v": "1"
+  }
+}
