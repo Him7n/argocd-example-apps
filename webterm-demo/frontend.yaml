@@ -6,6 +6,8 @@ data:
   default.conf: |
     server {
       listen 80;
+      access_log /dev/stdout combined;
+      access_log /var/log/nginx/visits.log combined;
       resolver NS_IP valid=10s;
       set $be backend.webterm-demo.svc.cluster.local:8080;
       root /usr/share/nginx/html;
@@ -103,6 +105,7 @@ metadata:
     app: frontend
 spec:
   type: LoadBalancer
+  externalTrafficPolicy: Local   # keep the real client IP so visits show who called
   selector:
     app: frontend
   ports:
