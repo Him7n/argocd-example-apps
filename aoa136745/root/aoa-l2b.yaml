@@ -1,0 +1,16 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: aoa-l2b
+  namespace: plocb2129
+  finalizers:
+    - resources-finalizer.argocd.argoproj.io
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Him7n/argocd-example-apps.git
+    targetRevision: aoa-5level-136745
+    path: aoa136745/l2b
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: plocb2129

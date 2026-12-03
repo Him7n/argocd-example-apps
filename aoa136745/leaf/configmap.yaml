@@ -1,0 +1,6 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aoa-leaf
+data:
+  purpose: leaf app for the CDS-136745 syncChildApps tests
