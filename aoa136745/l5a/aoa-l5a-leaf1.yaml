@@ -3,10 +3,13 @@ kind: Application
 metadata:
   name: aoa-l5a-leaf1
   namespace: plocb2129
+  labels:
+    harness.io/serviceRef: aoa136745svc
+    harness.io/envRef: aoa136745env
   finalizers:
     - resources-finalizer.argocd.argoproj.io
 spec:
-  project: default
+  project: default-himanshutest
   source:
     repoURL: https://github.com/Him7n/argocd-example-apps.git
     targetRevision: aoa-5level-136745
