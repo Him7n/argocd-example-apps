@@ -1,0 +1,20 @@
+# parent with EXACTLY 3 children for selective sync demo (sync 2 of 3)
+config:
+  applicationNamespace: himanshu-qa-project
+  project: default-donotremovehimanshutest
+  spec:
+    destination:
+      server: https://kubernetes.default.svc
+    source:
+      repoURL: https://github.com/argoproj/argocd-example-apps
+      targetRevision: master
+applications:
+  - name: sel-child-a
+    path: guestbook
+  - name: sel-child-b
+    path: helm-guestbook
+    tool:
+      helm:
+        releaseName: sel-child-b
+  - name: sel-child-c
+    path: kustomize-guestbook

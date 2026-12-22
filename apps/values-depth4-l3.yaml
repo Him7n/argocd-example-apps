@@ -1,0 +1,17 @@
+config:
+  applicationNamespace: himanshu-qa-project
+  project: default-donotremovehimanshutest
+  spec:
+    destination:
+      server: https://kubernetes.default.svc
+    source:
+      repoURL: https://github.com/Him7n/argocd-example-apps
+      targetRevision: master
+applications:
+  - name: d4-leaf-guestbook
+    path: guestbook
+  - name: d4-leaf-helm
+    path: helm-guestbook
+    tool:
+      helm:
+        releaseName: d4-leaf-helm

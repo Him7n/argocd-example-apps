@@ -1,0 +1,23 @@
+config:
+  applicationNamespace: himanshu-qa-project
+  project: default-donotremovehimanshutest
+  spec:
+    destination:
+      server: https://kubernetes.default.svc
+    source:
+      repoURL: https://github.com/Him7n/argocd-example-apps
+      targetRevision: master
+applications:
+  - name: d4-l3-apps
+    path: apps
+    destination:
+      namespace: himanshu-qa-project
+    tool:
+      helm:
+        valueFiles:
+          - values-depth4-l3.yaml
+        parameters:
+          - name: config.applicationNamespace
+            value: himanshu-qa-project
+          - name: config.project
+            value: default-donotremovehimanshutest
